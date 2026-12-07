@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+:root {
+    --burnt_orange: #E55E24;
+    --leather_brown: #251818;
+    --leather_black: #1B1B1B;
+    --counter_stitch: #D8C99B;
+    --gold_accent: #EFBF04;
+
+    --font-heading: 5.5rem;
+    --font-subheading: 2.5rem;
+    --font-body: 1.5rem;
+}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap');
+
+body {
+    background-color: var(--leather_brown);
+    color: var(--counter_stitch);
+    font-family: 'Noto Sans', sans-serif;
+    margin: 0% 15%;
+}
+
+img {
+  height: auto;
+  width: 250px;
+}
+
+.site-header-container {
+    margin-top: 10%;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.site-header-text {
+    flex-direction: column;
+}
+
+.site-header-links {
+    flex-direction: row;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 70%;
+    display: flex;
+    background-color: var(--leather_brown);
+    border-bottom: 1px dashed var(--counter_stitch);
+    justify-content: space-between;
+    color: var(--gold_accent);
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navbar ul li a.active {
+  background-color: var(--leather_black);
+}
+
+.experience-section ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.experience-section .button-border {
+    outline: 4px solid var(--leather_black);
+    padding: 3px;
+}
+
+.experience-section button {
+    font-size: large;
+    background-color: var(--leather_brown);
+    border: 1px dashed var(--counter_stitch);
+    color: var(--gold_accent);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    padding: 3px;
+}
+
+.project-section {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.project-section a{
+    border: 4px solid var(--leather_black);
+    padding: 3px;
+    border-radius: 5px;
+    position: relative;
+    display: inline-block;
+
+}
+
+.project-section a img{
+    border: 1px dashed var(--counter_stitch);
+    padding: 3px;
+    border-radius: 5px;
+    display: block;
+
+}
+
+.project-section .overlay {
+    position: absolute;
+    left: 1%;
+    width: 98%;
+    height: 30%;
+    bottom: 1%;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 1));
+    color: var(--counter_stitch);
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 0 5px;
+}
+
+.project-section ul {  
+    position: relative;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+
+}
+
+.project-section ul li {
+    color: var(--leather_black);
+    background-color: var(--counter_stitch);
+    text-decoration: none;
+    border-radius: 2px;
+    padding: 5px;
+}
