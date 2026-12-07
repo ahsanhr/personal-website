@@ -39,8 +39,20 @@ img {
 }
 
 .site-header-links {
+    display: flex;
     flex-direction: row;
+    gap: 10px;
 }
+
+.site-header-links a button{
+    cursor: pointer;
+    padding: 3px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3px;
+}
+
 
 .navbar {
     position: fixed;
@@ -76,7 +88,7 @@ img {
     display: flex;
 }
 
-.experience-section .button-border {
+.button-border {
     outline: 4px solid var(--leather_black);
     padding: 3px;
 }
@@ -122,7 +134,7 @@ img {
     width: 98%;
     height: 30%;
     bottom: 1%;
-    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 1));
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1));
     color: var(--counter_stitch);
     display: flex;
     flex-direction: column;
