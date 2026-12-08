@@ -32,7 +32,6 @@
              <img src="./logos/linkedin-logo.svg" alt="" style="height: auto; width: 1.5rem;">Linkedin</button></a>
         <a href="https://www.instagram.com/fishh_bones_/" target="_blank" rel="noreferrer"><button >
             <img src="./logos/instagram-logo.svg" alt="" style="height: auto; width: 1.5rem;">Instagram</button></a>
-        <!-- <a href="" target="_blank" rel="noreferrer">Substack</a> -->
          </div>
     </div>
     <img src="./images/headshot.jpg" alt="headshot" style="height: auto; width: 15rem;">
@@ -46,13 +45,12 @@
         </button></li>
     </ul>
     </div>
-    <script>
-        
-    </script>
     <h1>Projects</h1>
     <div class = "project-section">
-        <a href="https://thehearthsocial.com/" target="_blank" rel="noreferrer" style="height: auto; width: 615px;">
-        <img src="./images/hearth.png" style="height: auto; width: 50rem;">
+        <div class="project-item">
+        <a href="https://thehearthsocial.com/" target="_blank" rel="noreferrer">    
+        <img src="./images/hearth.png" />
+        <video src="./demos/hearth_demo.webm" muted loop playsinline preload="metadata"></video>
         <div class="overlay">
         <p><b>Hearth</b> - Corkboard style shared productivity space with social accountability</p>
         <ul>
@@ -60,10 +58,44 @@
             <li>CSS</li>
             <li>JavaScript</li>
             <li>Python (FastAPI)</li>
-            <li>MongoDB Atlus</li>
+            <li>MongoDB Atlas</li>
         </ul>   
         </div>
         </a>
+        </div>
+            <script>
+                document.querySelectorAll('.project-item').forEach((container) => {
+                    const img = container.querySelector('img');
+                    const video = container.querySelector('video');
+                    container.addEventListener('mouseenter', () => {
+                        img.style.display = 'none';
+                        video.style.display = 'block';
+                        video.play();
+                    });
+                    container.addEventListener('mouseleave', () => {
+                        img.style.display = 'block';
+                        video.style.display = 'none';
+                        video.pause();
+                        video.currentTime = 0;
+                    });
+                });
+            </script>
+        <!-- <div class="project-item">
+        <a href="" target="_blank" rel="noreferrer">
+        <img src="" style="height: auto; width: 50rem;" />
+        <video src="" muted loop style="height: auto; width: 50rem; display: none;"></video>
+        <div class="">
+        <p><b></b></p>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>   
+        </div>
+        </a>
+        </div> -->
     </div>
     <!-- <h2><a href="./art-gallery.html"> Art Gallery</a> </h2>
         <p>I love to work on all sorts of art in my free time. Cooking, music, sewing, drawing and sculpture I like to dabble in it all!</p>
